@@ -1,0 +1,4 @@
+interface:
+  display_name: "ima 共享库文件互传"
+  short_description: "配置两台电脑的共享知识库，传送指定文件，核对回下载与对端实收"
+  default_prompt: "用 $ima-file-handoff 检查我这台电脑的配置，先做离线自测，再引导两端绑定和验收。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UU 双机文件互传"
+  short_description: "引导两台电脑建立 UU 主线和反向映射，通过加密收件箱核验文件"
+  default_prompt: "用 $uu-file-link 检查两端角色和端口，按不接管桌面的方式配置文件互传并核对实收。"
