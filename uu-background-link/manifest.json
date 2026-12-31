@@ -1,0 +1,14 @@
+{
+  "name": "uu-background-link",
+  "version": "1.6.3",
+  "files": {
+    "SKILL.md": "729d6c7bb6174006656980368552d522ed349077d68b32d732ca83d49d34ff33",
+    "scripts/uu.ps1": "11fc3bcc5758c9f7275fdff042b47f458b4ac182e138aaf3155ce71c45718f59",
+    "scripts/uu_link.py": "c86ca13984e496c5fb0f79f2074f21b969e67c0594c8745a61dd0a7e823c287c",
+    "scripts/selftest.py": "981366bc934f19d343e4f760fe949ea05287150f583c47a26d170d299fbdee56",
+    "references/routes.md": "da56b096688b0807915728c89c987b1ff1a9aeaf5345e03b50fe01e9946bc3b1",
+    "references/control.md": "b063e1db547b5fcfe7edd3f55748788618f2ca188f49783f24dc12a0728be4dc",
+    "scripts/uu_runtime.py": "c576b4d459df64fd1444dcafadb1d0f6d9620778958ffdfe591b10581070491c",
+    "references/Happier-LICENCE.txt": "e251d0448ef3ce023c20ebac9b90a7d8642b1434825838247d6e457668eb3e00"
+  }
+}
